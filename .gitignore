@@ -1,0 +1,10 @@
+# Simulation executables
+sim/voting_sim
+*.out
+
+# Temporary files
+*.log
+*.tmp
+
+# Editor files
+*~

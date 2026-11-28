@@ -1,0 +1,214 @@
+$date
+	Sat Nov 28 11:03:00 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module mini_voting_machine_tb $end
+$var wire 4 ! V [3:0] $end
+$var wire 1 " MAX_VOTE $end
+$var wire 3 # COUNT [2:0] $end
+$var reg 4 $ D [3:0] $end
+$var reg 1 % EN_GLOBAL $end
+$var reg 2 & SEL [1:0] $end
+$var reg 1 ' clk $end
+$var reg 1 ( rst $end
+$scope module DUT $end
+$var wire 4 ) D [3:0] $end
+$var wire 1 % EN_GLOBAL $end
+$var wire 2 * SEL [1:0] $end
+$var wire 1 ' clk $end
+$var wire 1 ( rst $end
+$var wire 4 + vote_set [3:0] $end
+$var wire 1 , new_vote $end
+$var wire 1 - mux_out $end
+$var wire 4 . decoder_out [3:0] $end
+$var wire 4 / V [3:0] $end
+$var wire 1 " MAX_VOTE $end
+$var wire 3 0 COUNT [2:0] $end
+$scope module M1 $end
+$var wire 4 1 D [3:0] $end
+$var wire 2 2 SEL [1:0] $end
+$var wire 1 - Y $end
+$upscope $end
+$scope module M2 $end
+$var wire 1 3 EN $end
+$var wire 2 4 SEL [1:0] $end
+$var reg 4 5 Y [3:0] $end
+$upscope $end
+$scope module M3 $end
+$var wire 1 ' clk $end
+$var wire 1 ( rst $end
+$var wire 4 6 vote_set [3:0] $end
+$var wire 1 , new_vote $end
+$var reg 4 7 V [3:0] $end
+$upscope $end
+$scope module M4 $end
+$var wire 1 ' clk $end
+$var wire 1 ( rst $end
+$var wire 1 , vote_enable $end
+$var wire 1 " MAX_VOTE $end
+$var reg 3 8 COUNT [2:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 8
+b0 7
+b0 6
+b0 5
+b0 4
+03
+b0 2
+b0 1
+b0 0
+b0 /
+b0 .
+0-
+0,
+b0 +
+b0 *
+b0 )
+1(
+0'
+b0 &
+0%
+b0 $
+b0 #
+0"
+b0 !
+$end
+#5
+1'
+#10
+1,
+b1 +
+b1 6
+b1 .
+b1 5
+13
+0'
+1%
+1-
+b1 $
+b1 )
+b1 1
+0(
+#15
+0,
+b1 !
+b1 /
+b1 7
+b1 #
+b1 0
+b1 8
+1'
+#20
+1,
+b10 +
+b10 6
+b10 .
+b10 5
+0'
+b1 &
+b1 *
+b1 2
+b1 4
+1-
+b10 $
+b10 )
+b10 1
+#25
+0,
+b10 #
+b10 0
+b10 8
+b11 !
+b11 /
+b11 7
+1'
+#30
+1,
+b100 +
+b100 6
+b100 .
+b100 5
+0'
+b10 &
+b10 *
+b10 2
+b10 4
+1-
+b100 $
+b100 )
+b100 1
+#35
+0,
+b111 !
+b111 /
+b111 7
+b11 #
+b11 0
+b11 8
+1'
+#40
+1,
+b1000 +
+b1000 6
+b1000 .
+b1000 5
+0'
+b11 &
+b11 *
+b11 2
+b11 4
+1-
+b1000 $
+b1000 )
+b1000 1
+#45
+0,
+1"
+b100 #
+b100 0
+b100 8
+b1111 !
+b1111 /
+b1111 7
+1'
+#50
+b1 +
+b1 6
+b1 .
+b1 5
+0'
+b0 &
+b0 *
+b0 2
+b0 4
+1-
+b1 $
+b1 )
+b1 1
+#55
+1'
+#60
+b0 +
+b0 6
+b0 .
+b0 5
+03
+0'
+0%
+#65
+1'
+#70
+0'
